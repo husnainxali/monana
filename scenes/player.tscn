@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://beylrbl55lmnc"]
+
+[ext_resource type="Script" uid="uid://bwhvneesjt4sc" path="res://monana/scripts/player.gd" id="1_g2els"]
+[ext_resource type="PackedScene" uid="uid://wcenq4xgthvt" path="res://monana/assets/ep3_assets.CEw0C9Rc/hero_male.glb" id="2_qhqgy"]
+[ext_resource type="Script" uid="uid://dx7m727gvw1s6" path="res://monana/scripts/camera_rig.gd" id="3_qhqgy"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_kgtla"]
+
+[node name="player" type="CharacterBody3D" unique_id=2107722818]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+script = ExtResource("1_g2els")
+
+[node name="hero_male" parent="." unique_id=1080029324 instance=ExtResource("2_qhqgy")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+
+[node name="Skeleton3D" parent="hero_male/HeroRig_export" parent_id_path=PackedInt32Array(1080029324, 1548221142) index="0" unique_id=504685825]
+bones/0/position = Vector3(-0.0016008628, 1.108446, -0.017965563)
+bones/0/rotation = Quaternion(1, 5.056924e-15, 1.0658141e-14, 6.16095e-08)
+bones/1/rotation = Quaternion(0.7283687, 0.0030959996, 0.0052492004, 0.6851583)
+bones/2/rotation = Quaternion(-0.79599494, -0.10648439, -0.06613396, 0.59218204)
+bones/3/rotation = Quaternion(0.27690035, -0.0040326766, 0.023192292, 0.9606102)
+bones/4/rotation = Quaternion(-0.15620875, -0.013338087, 0.09372438, 0.9831769)
+bones/5/rotation = Quaternion(-0.7942667, 0.09922777, 0.051786333, 0.5971705)
+bones/6/rotation = Quaternion(0.2697591, 0.004041254, -0.022594148, 0.96265435)
+bones/7/rotation = Quaternion(-0.15337186, 0.014286825, -0.09049877, 0.98391217)
+bones/8/rotation = Quaternion(0.99557847, -0.009978348, -0.00044646842, -0.09340216)
+bones/9/rotation = Quaternion(-0.06446282, 2.8165636e-07, -6.4309567e-09, 0.9979201)
+bones/10/rotation = Quaternion(-0.73202974, 0.039895684, 0.030396549, 0.6794239)
+bones/11/rotation = Quaternion(0.98049587, 0.1805739, 0.03955317, -0.06675739)
+bones/12/rotation = Quaternion(-0.39788046, 0.0065176347, -0.031848658, 0.91686124)
+bones/13/rotation = Quaternion(-0.048433453, -0.12855624, 0.2228024, 0.9651356)
+bones/14/rotation = Quaternion(-0.43457532, 0.89500916, -0.07173615, 0.070404)
+bones/15/rotation = Quaternion(-0.1721431, 0.7210735, 0.19182459, 0.64313537)
+bones/16/rotation = Quaternion(-0.2176696, -0.0001069269, 0.00037533257, 0.9760225)
+bones/17/rotation = Quaternion(-0.18079056, -1.1645708e-06, -3.1288474e-07, 0.9835217)
+bones/18/rotation = Quaternion(-1.3820726e-07, -0.042136915, -2.124145e-06, 0.99911195)
+bones/19/rotation = Quaternion(0.7206885, -0.6926366, -0.013503372, -0.026083525)
+bones/20/rotation = Quaternion(0.9723946, -0.20915557, -0.01941744, -0.101615936)
+bones/21/rotation = Quaternion(-0.38312206, -0.0065631424, 0.03066715, 0.9231652)
+bones/22/rotation = Quaternion(-0.026263036, -0.053810805, -0.10284777, 0.99289334)
+bones/24/rotation = Quaternion(0.4345752, 0.89500934, -0.07173601, -0.07040387)
+bones/25/rotation = Quaternion(-0.17214315, -0.7210734, -0.19182467, 0.64313555)
+bones/26/rotation = Quaternion(-0.21766965, 0.00010679192, -0.0003753288, 0.9760225)
+bones/27/rotation = Quaternion(-0.18079045, 1.1404346e-06, 2.9008703e-07, 0.98352164)
+bones/28/rotation = Quaternion(1.9567075e-07, -0.12650853, 2.1485587e-06, 0.9919656)
+bones/29/rotation = Quaternion(0.99971575, 1.2521448e-08, -8.319377e-08, 0.023842245)
+bones/29/scale = Vector3(1, 1.0000001, 1.0000014)
+
+[node name="AnimationPlayer" parent="hero_male" index="1" unique_id=148370337]
+autoplay = &"freehand_idle"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=836138176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("CapsuleShape3D_kgtla")
+
+[node name="SpringArm3D" type="SpringArm3D" parent="." unique_id=1177211169]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0492178, 0)
+spring_length = 2.4
+script = ExtResource("3_qhqgy")
+
+[node name="Camera3D" type="Camera3D" parent="SpringArm3D" unique_id=279875657]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.049, 2.4)
+
+[editable path="hero_male"]

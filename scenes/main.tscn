@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://boyhs2eleojsl"]
+
+[ext_resource type="PackedScene" uid="uid://beylrbl55lmnc" path="res://monana/scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://3s7vuqmo7ld4" path="res://monana/assets/ep3_assets.CEw0C9Rc/test_level.glb" id="2_0wfyh"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0wfyh"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_sugp2"]
+sky_material = SubResource("ProceduralSkyMaterial_0wfyh")
+
+[sub_resource type="Environment" id="Environment_jyhfs"]
+background_mode = 2
+sky = SubResource("Sky_sugp2")
+glow_enabled = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_vnyys"]
+size = Vector3(20, 0.5, 20)
+
+[node name="Node3D" type="Node3D" unique_id=495554057]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1837680491]
+environment = SubResource("Environment_jyhfs")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1193102027]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=646881295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2547642, 0)
+visible = false
+use_collision = true
+mesh = SubResource("BoxMesh_vnyys")
+
+[node name="player" parent="." unique_id=2107722818 instance=ExtResource("1_o5qli")]
+
+[node name="test_level" parent="." unique_id=487713495 instance=ExtResource("2_0wfyh")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.967355, -0.109083414, 5.973501)
