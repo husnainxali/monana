@@ -13,7 +13,7 @@ script = ExtResource("1_g2els")
 [node name="hero_male" parent="." unique_id=1080029324 instance=ExtResource("2_qhqgy")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="hero_male/HeroRig_export" parent_id_path=PackedInt32Array(1080029324, 1548221142) index="0" unique_id=504685825]
+[node name="Skeleton3D" parent="hero_male/HeroRig_export" parent_id_path=PackedInt32Array(1080029324, 488468927) index="0" unique_id=1483065290]
 bones/0/position = Vector3(-0.0016008628, 1.108446, -0.017965563)
 bones/0/rotation = Quaternion(1, 5.056924e-15, 1.0658141e-14, 6.16095e-08)
 bones/1/rotation = Quaternion(0.7283687, 0.0030959996, 0.0052492004, 0.6851583)
@@ -46,7 +46,7 @@ bones/28/rotation = Quaternion(1.9567075e-07, -0.12650853, 2.1485587e-06, 0.9919
 bones/29/rotation = Quaternion(0.99971575, 1.2521448e-08, -8.319377e-08, 0.023842245)
 bones/29/scale = Vector3(1, 1.0000001, 1.0000014)
 
-[node name="AnimationPlayer" parent="hero_male" index="1" unique_id=148370337]
+[node name="AnimationPlayer" parent="hero_male" index="1" unique_id=1881548635]
 autoplay = &"freehand_idle"
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=836138176]
@@ -54,8 +54,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_kgtla")
 
 [node name="SpringArm3D" type="SpringArm3D" parent="." unique_id=1177211169]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0492178, 0)
-spring_length = 2.4
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.0492178, 0)
+top_level = true
+spring_length = 3.4
 script = ExtResource("3_qhqgy")
 
 [node name="Camera3D" type="Camera3D" parent="SpringArm3D" unique_id=279875657]

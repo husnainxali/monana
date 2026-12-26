@@ -26,3 +26,9 @@ func _physics_process(delta: float) -> void:
 		velocity.z = move_toward(velocity.z, 0, SPEED)
 
 	move_and_slide()
+	turn_to(direction)
+	
+func turn_to(direction : Vector3)-> void:
+	var yaw := atan2(-direction.x,-direction.y)
+	rotation.y = yaw
+	pass
