@@ -1,0 +1,15 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://b5s4n4nyh5ir"]
+
+[ext_resource type="AudioStream" uid="uid://c4xxo54ohk5dj" path="res://monana/assets/Audio/Footsteps/grass_step_1.wav" id="1_7mbsi"]
+[ext_resource type="AudioStream" uid="uid://c53gmfacio5gp" path="res://monana/assets/Audio/Footsteps/grass_step_2.wav" id="2_ljvjp"]
+[ext_resource type="AudioStream" uid="uid://v38da1uuvhdt" path="res://monana/assets/Audio/Footsteps/grass_step_3.wav" id="3_wb1j3"]
+[ext_resource type="AudioStream" uid="uid://dxv2c32wpgxd1" path="res://monana/assets/Audio/Footsteps/grass_step_4.wav" id="4_46aqf"]
+
+[resource]
+random_pitch = 1.0717734
+random_volume_offset_db = 0.2
+streams_count = 4
+stream_0/stream = ExtResource("1_7mbsi")
+stream_1/stream = ExtResource("2_ljvjp")
+stream_2/stream = ExtResource("3_wb1j3")
+stream_3/stream = ExtResource("4_46aqf")

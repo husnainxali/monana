@@ -1,0 +1,15 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://c771ll216xkvf"]
+
+[ext_resource type="AudioStream" uid="uid://b50l4wdcsotnl" path="res://monana/assets/Audio/Footsteps/sand_step_1.wav" id="1_6hxel"]
+[ext_resource type="AudioStream" uid="uid://dudgp5utyrj3t" path="res://monana/assets/Audio/Footsteps/sand_step_2.wav" id="2_ha1g0"]
+[ext_resource type="AudioStream" uid="uid://bhq14p4sxqor3" path="res://monana/assets/Audio/Footsteps/sand_step_3.wav" id="3_mgba4"]
+[ext_resource type="AudioStream" uid="uid://uogxxcw41uoj" path="res://monana/assets/Audio/Footsteps/sand_step_4.wav" id="4_j18pp"]
+
+[resource]
+random_pitch = 1.0717734
+random_volume_offset_db = 0.2
+streams_count = 4
+stream_0/stream = ExtResource("1_6hxel")
+stream_1/stream = ExtResource("2_ha1g0")
+stream_2/stream = ExtResource("3_mgba4")
+stream_3/stream = ExtResource("4_j18pp")

@@ -2,6 +2,12 @@
 
 [ext_resource type="PackedScene" uid="uid://beylrbl55lmnc" path="res://monana/scenes/player.tscn" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://3s7vuqmo7ld4" path="res://monana/assets/ep3_assets.CEw0C9Rc/test_level.glb" id="2_0wfyh"]
+[ext_resource type="Script" uid="uid://d2qfkakp3c1qg" path="res://monana/scripts/worldsound.gd" id="3_n2f4u"]
+[ext_resource type="AudioStream" uid="uid://dxhckeapu570q" path="res://monana/assets/Audio/Music/temple.mp3" id="3_u3rh2"]
+[ext_resource type="AudioStream" uid="uid://baguwkswvc7kk" path="res://monana/assets/Audio/Footsteps/stonestep_sounds.tres" id="4_n2f4u"]
+[ext_resource type="AudioStream" uid="uid://cejmdg5qpbd2m" path="res://monana/assets/Audio/Footsteps/woodstep_sounds.tres" id="5_1ur5e"]
+[ext_resource type="AudioStream" uid="uid://b5s4n4nyh5ir" path="res://monana/assets/Audio/Footsteps/grass_step_sounds.tres" id="6_mudfa"]
+[ext_resource type="AudioStream" uid="uid://dta0ptjnmu2co" path="res://monana/assets/Audio/Footsteps/dirt_step_sounds.tres" id="7_yb8st"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_0wfyh"]
 sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
@@ -37,3 +43,29 @@ mesh = SubResource("BoxMesh_vnyys")
 
 [node name="test_level" parent="." unique_id=487713495 instance=ExtResource("2_0wfyh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.967355, -0.109083414, 5.973501)
+
+[node name="StaticBody3D" parent="test_level/level" parent_id_path=PackedInt32Array(487713495, 744752928) index="0" unique_id=830377904]
+script = ExtResource("3_n2f4u")
+footstep_sounds = ExtResource("4_n2f4u")
+
+[node name="StaticBody3D" parent="test_level/wood" parent_id_path=PackedInt32Array(487713495, 1259592200) index="0" unique_id=343719567]
+script = ExtResource("3_n2f4u")
+footstep_sounds = ExtResource("5_1ur5e")
+
+[node name="StaticBody3D" parent="test_level/snow" parent_id_path=PackedInt32Array(487713495, 17136850) index="0" unique_id=1639929649]
+script = ExtResource("3_n2f4u")
+
+[node name="StaticBody3D" parent="test_level/grass" parent_id_path=PackedInt32Array(487713495, 1738118274) index="0" unique_id=2096278780]
+script = ExtResource("3_n2f4u")
+footstep_sounds = ExtResource("6_mudfa")
+
+[node name="StaticBody3D" parent="test_level/dirt" parent_id_path=PackedInt32Array(487713495, 2013592669) index="0" unique_id=637362482]
+script = ExtResource("3_n2f4u")
+footstep_sounds = ExtResource("7_yb8st")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1657105270]
+stream = ExtResource("3_u3rh2")
+autoplay = true
+bus = &"music"
+
+[editable path="test_level"]
