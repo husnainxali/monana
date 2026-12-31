@@ -44,22 +44,22 @@ mesh = SubResource("BoxMesh_vnyys")
 [node name="test_level" parent="." unique_id=487713495 instance=ExtResource("2_0wfyh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.967355, -0.109083414, 5.973501)
 
-[node name="StaticBody3D" parent="test_level/level" parent_id_path=PackedInt32Array(487713495, 744752928) index="0" unique_id=830377904]
+[node name="StaticBody3D" parent="test_level/level" parent_id_path=PackedInt32Array(487713495, 2099783234) index="0" unique_id=1733594973]
 script = ExtResource("3_n2f4u")
 footstep_sounds = ExtResource("4_n2f4u")
 
-[node name="StaticBody3D" parent="test_level/wood" parent_id_path=PackedInt32Array(487713495, 1259592200) index="0" unique_id=343719567]
+[node name="StaticBody3D" parent="test_level/wood" parent_id_path=PackedInt32Array(487713495, 955578019) index="0" unique_id=1814714979]
 script = ExtResource("3_n2f4u")
 footstep_sounds = ExtResource("5_1ur5e")
 
-[node name="StaticBody3D" parent="test_level/snow" parent_id_path=PackedInt32Array(487713495, 17136850) index="0" unique_id=1639929649]
+[node name="StaticBody3D" parent="test_level/snow" parent_id_path=PackedInt32Array(487713495, 1560538468) index="0" unique_id=729586242]
 script = ExtResource("3_n2f4u")
 
-[node name="StaticBody3D" parent="test_level/grass" parent_id_path=PackedInt32Array(487713495, 1738118274) index="0" unique_id=2096278780]
+[node name="StaticBody3D" parent="test_level/grass" parent_id_path=PackedInt32Array(487713495, 96007992) index="0" unique_id=428354814]
 script = ExtResource("3_n2f4u")
 footstep_sounds = ExtResource("6_mudfa")
 
-[node name="StaticBody3D" parent="test_level/dirt" parent_id_path=PackedInt32Array(487713495, 2013592669) index="0" unique_id=637362482]
+[node name="StaticBody3D" parent="test_level/dirt" parent_id_path=PackedInt32Array(487713495, 210181561) index="0" unique_id=1040642338]
 script = ExtResource("3_n2f4u")
 footstep_sounds = ExtResource("7_yb8st")
 
